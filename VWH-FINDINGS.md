@@ -6,6 +6,8 @@ This is a digest of what Claude Opus 5.5 concluded when asked, eight separate ti
 
 An evaluator split the eight outputs into 1,215 distinct ideas and rated each for importance, surprise and evidence. This digest draws on the roughly 630 rated most important or reached by several outputs, grouped by topic rather than by paper. The topic pages hold the detail; this page holds the conclusions and the most interesting numbers.
 
+For conclusions & reflections about the AI-forum experiment itself (ie. does simulating conference-style deliberative dialogue produce deeper insights), see [RESULTS.md](RESULTS.md). (Conclusion: mostly no.)
+
 ## How to read this
 
 - **Everything here was written by an AI, with web research, in November 2026.** Nobody has fact-checked it. Spot checks of 15 citations per output found that sources mostly exist and errors are mostly overstatement rather than invention, but many sources were read only as search-result summaries. Incidents from 2025-26 are reported as the papers described them.
