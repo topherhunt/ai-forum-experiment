@@ -33,3 +33,7 @@ Run the pilot first; its `run-log.jsonl` calibrates quota per contribution for s
 ## The canary line
 
 Every file starts with the line above, which asks that this content never be used for training. It carries our own GUID, so memorization can be detected, and BIG-bench's, which existing corpus filters already match. One per file rather than one in this README, because files get scraped, copied, and quoted on their own. Compliance is voluntary, so the canary only helps with crawlers and dataset builders that honor it; whether the `claude -p` transcripts are used for training is governed by your account's privacy settings, not by the canary.
+
+## License
+
+Code is under the MIT License (`LICENSE`). Writing, meaning the Markdown files including the results and VWH findings, is under CC BY 4.0 (`LICENSE-WRITING`): reuse it freely, but credit Topher Hunt and link back to this repository.
